@@ -1,0 +1,122 @@
+body {
+    font-family: sans-serif;
+    background-color: black;
+}
+
+header a {
+    color: white;
+    margin-top: auto;
+    text-decoration: none;
+}
+
+header h1 {
+    color: white;
+}
+
+header img {
+    width: 50px;
+    float: left;
+    margin: 13px;
+}
+
+header {
+    background-color: #00A7B9;
+    height: 80px;
+    padding: 5px;
+}
+
+header h6 {
+    margin-top: 70px;
+    margin-right: 20px;
+}
+
+main img {
+    padding: 15px;
+    width: 50px;
+}
+
+.person {
+    border-right: 3px solid white;
+    border-bottom: 3px solid white;
+    width: 200px;
+    /* float: left; */
+
+}
+
+.person a {
+    float: right;
+    padding-right: 30%;
+    padding-top: 17%;
+    color: white;
+    text-decoration: none;
+}
+
+.SingIn {
+    color: white;
+    float: right;
+    margin-top: 250px;
+    width: 50%;
+}
+
+.chat-container {
+    width: 500px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    margin-top: 5%;
+    margin-left: 35%;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.message {
+    padding: 8px 12px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    word-break: break-word;
+}
+
+.message.sent {
+    background-color: #DCF8C6;
+    align-self: flex-end;
+}
+
+.message.received {
+    background-color: #E5E5EA;
+    align-self: flex-start;
+}
+
+.chat-input {
+    padding: 10px;
+    display: flex;
+    border-top: 1px solid #ccc;
+    float: left;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.chat-input button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.chat-input buttonhover {
+    background-color: #3e8e41;
+}
